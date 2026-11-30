@@ -1,0 +1,7 @@
+# Dependencias de Python además de las del sistema (GTK 3 vía PyGObject)
+numpy>=1.24
+Pillow>=10.0
+# Para GTK hay que instalar los paquetes del sistema:
+#   python3-gi gir1.2-gtk-3.0
+# Para audio y vídeo:
+#   ffmpeg
